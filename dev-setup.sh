@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🚀 Kura - Setup and Launch"
+echo "🚀 Pizza Pipeline - Setup and Launch"
 echo "================================="
 
 # Vérifier que nous sommes dans le bon répertoire

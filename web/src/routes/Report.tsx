@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Box, Typography, Button, Alert, Card, CardContent, Chip } from '@mui/material';
 import { getWeeklyReport } from '../api/client';
 import { WeeklyReportResponse } from '../types';
-import { WeekSelector, KuraLoader, EmotionGauge } from '../components/kura';
+import { WeekSelector, PizzaLoader, EmotionGauge } from '../components/pizza';
 
 function getScoreColor(score: number): string {
   if (score >= 80) return '#10b981'; // green
@@ -174,7 +174,7 @@ export default function Report(): JSX.Element {
       
       {loading && (
         <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '200px' }}>
-          <KuraLoader />
+          <PizzaLoader />
         </Box>
       )}
       

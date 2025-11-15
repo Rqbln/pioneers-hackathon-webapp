@@ -14,7 +14,7 @@ import {
 import { uploadRecording } from '../api/client';
 import { useStore } from '../store';
 import { RecordingItem } from '../types';
-import { EmptyState, KuraLoader } from '../components/kura';
+import { EmptyState, PizzaLoader } from '../components/pizza';
 
 const pulse = keyframes`
   0% {
@@ -327,7 +327,7 @@ export default function Recorder(): JSX.Element {
                           onClick={() => uploadRecordingById(recording.id)}
                           disabled={isUploading}
                         >
-                          {isUploading ? <KuraLoader size={24} /> : (recording.status === 'Error' ? 'Retry' : 'Upload')}
+                          {isUploading ? <PizzaLoader size={24} /> : (recording.status === 'Error' ? 'Retry' : 'Upload')}
                         </Button>
                       )}
                     </Box>

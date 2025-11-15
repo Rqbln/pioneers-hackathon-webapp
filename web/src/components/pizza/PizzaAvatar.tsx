@@ -2,16 +2,16 @@ import { Box, SxProps, Theme } from '@mui/material';
 
 type Mood = 'happy' | 'neutral' | 'concerned';
 
-interface KuraAvatarProps {
+interface PizzaAvatarProps {
   mood?: Mood;
   size?: number;
   sx?: SxProps<Theme>;
 }
 
 const moodEmojis: Record<Mood, string> = {
-  happy: '🦊',
-  neutral: '🦊',
-  concerned: '🦊',
+  happy: '🍕',
+  neutral: '🍕',
+  concerned: '🍕',
 };
 
 const moodStyles: Record<Mood, SxProps<Theme>> = {
@@ -26,7 +26,7 @@ const moodStyles: Record<Mood, SxProps<Theme>> = {
   },
 };
 
-export default function KuraAvatar({ mood = 'happy', size = 48, sx }: KuraAvatarProps) {
+export default function PizzaAvatar({ mood = 'happy', size = 48, sx }: PizzaAvatarProps) {
   return (
     <Box
       sx={{
@@ -44,7 +44,7 @@ export default function KuraAvatar({ mood = 'happy', size = 48, sx }: KuraAvatar
         ...(sx as any),
       }}
       role="img"
-      aria-label={`Kura fox mascot, mood: ${mood}`}
+      aria-label={`Pizza mascot, mood: ${mood}`}
     >
       {moodEmojis[mood]}
     </Box>

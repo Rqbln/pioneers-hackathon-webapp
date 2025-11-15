@@ -1,31 +1,31 @@
 import { Box, Typography, SxProps, Theme } from '@mui/material';
 import { ReactNode } from 'react';
-import { kuraTokens } from '../../theme/theme';
+import { pizzaTokens } from '../../theme/theme';
 
-interface KuraMessageProps {
+interface PizzaMessageProps {
   children: ReactNode;
-  sender?: 'kura' | 'user';
+  sender?: 'pizza' | 'user';
   sx?: SxProps<Theme>;
 }
 
-export default function KuraMessage({ children, sender = 'kura', sx }: KuraMessageProps) {
-  const isKura = sender === 'kura';
+export default function PizzaMessage({ children, sender = 'pizza', sx }: PizzaMessageProps) {
+  const isPizza = sender === 'pizza';
 
   return (
     <Box
       sx={{
         maxWidth: '640px',
         width: 'fit-content',
-        marginLeft: isKura ? 0 : 'auto',
-        marginRight: isKura ? 'auto' : 0,
+        marginLeft: isPizza ? 0 : 'auto',
+        marginRight: isPizza ? 'auto' : 0,
         ...sx,
       }}
     >
       <Box
         sx={{
           position: 'relative',
-          backgroundColor: isKura ? kuraTokens.neutral.cream : 'primary.main',
-          color: isKura ? 'text.primary' : '#ffffff',
+          backgroundColor: isPizza ? pizzaTokens.neutral.cream : 'primary.main',
+          color: isPizza ? 'text.primary' : '#ffffff',
           borderRadius: '16px',
           padding: '16px 20px',
           boxShadow: 1,
@@ -35,12 +35,12 @@ export default function KuraMessage({ children, sender = 'kura', sx }: KuraMessa
             width: 0,
             height: 0,
             borderStyle: 'solid',
-            ...(isKura
+            ...(isPizza
               ? {
                   bottom: '12px',
                   left: '-8px',
                   borderWidth: '8px 8px 8px 0',
-                  borderColor: `transparent ${kuraTokens.neutral.cream} transparent transparent`,
+                  borderColor: `transparent ${pizzaTokens.neutral.cream} transparent transparent`,
                 }
               : {
                   bottom: '12px',

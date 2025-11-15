@@ -23,7 +23,7 @@ import CloudIcon from '@mui/icons-material/Cloud';
 import AssessmentIcon from '@mui/icons-material/Assessment';
 import SettingsIcon from '@mui/icons-material/Settings';
 import { Link, useLocation } from 'react-router-dom';
-import KuraAvatar from './kura/KuraAvatar';
+import PizzaAvatar from './pizza/PizzaAvatar';
 import { useThemeMode } from '../theme/ThemeProvider';
 
 export default function Navbar(): JSX.Element {
@@ -70,9 +70,9 @@ export default function Navbar(): JSX.Element {
         <Toolbar sx={{ justifyContent: 'space-between', px: { xs: 2, sm: 3 } }}>
           {/* Logo */}
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
-            <KuraAvatar mood="happy" size={40} />
+            <PizzaAvatar mood="happy" size={40} />
             <Box sx={{ fontSize: '20px', fontWeight: 700, fontFamily: '"Nunito", sans-serif' }}>
-              Kura
+              Pizza
             </Box>
           </Box>
 
@@ -168,9 +168,9 @@ export default function Navbar(): JSX.Element {
             borderColor: 'divider',
           }}>
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
-              <KuraAvatar mood="happy" size={36} />
+              <PizzaAvatar mood="happy" size={36} />
               <Box sx={{ fontSize: '18px', fontWeight: 700, fontFamily: '"Nunito", sans-serif' }}>
-                Kura
+                Pizza
               </Box>
             </Box>
             <IconButton 

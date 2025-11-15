@@ -1,6 +1,6 @@
 import { Box, Typography, Button, SxProps, Theme } from '@mui/material';
 import { ReactNode } from 'react';
-import KuraAvatar from './KuraAvatar';
+import PizzaAvatar from './PizzaAvatar';
 
 interface EmptyStateProps {
   icon?: ReactNode;
@@ -28,7 +28,7 @@ export default function EmptyState({ icon, title, message, action, sx }: EmptySt
       }}
     >
       <Box sx={{ marginBottom: 3 }}>
-        {icon || <KuraAvatar mood="neutral" size={80} />}
+        {icon || <PizzaAvatar mood="neutral" size={80} />}
       </Box>
       <Typography variant="h3" component="h2" gutterBottom>
         {title}

@@ -3,7 +3,7 @@ import { Box, Typography, Button, Card, CardContent, Chip, Dialog, DialogTitle, 
 import { getSessions, getSessionDetail } from '../api/client';
 import { useStore } from '../store';
 import { SessionItem, SessionDetailResponse } from '../types';
-import { EmptyState, KuraLoader, WeekSelector } from '../components/kura';
+import { EmptyState, PizzaLoader, WeekSelector } from '../components/pizza';
 
 export default function History(): JSX.Element {
   const [serverItems, setServerItems] = useState<SessionItem[]>([]);
@@ -197,7 +197,7 @@ export default function History(): JSX.Element {
           </Typography>
           {loading ? (
             <Box sx={{ display: 'flex', justifyContent: 'center', py: 6 }}>
-              <KuraLoader />
+              <PizzaLoader />
             </Box>
           ) : serverItems.length === 0 ? (
             <EmptyState
@@ -284,7 +284,7 @@ export default function History(): JSX.Element {
         <DialogContent>
           {detailLoading ? (
             <Box sx={{ display: 'flex', justifyContent: 'center', py: 4 }}>
-              <KuraLoader />
+              <PizzaLoader />
             </Box>
           ) : selectedSession ? (
             <Box sx={{ display: 'flex', flexDirection: 'column', gap: 3, pt: 2 }}>

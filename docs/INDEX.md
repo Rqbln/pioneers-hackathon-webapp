@@ -1,6 +1,6 @@
-# Kura Documentation Index
+# Pizza Pipeline Documentation Index
 
-Welcome to the Kura documentation! This index will help you navigate the various guides and references available.
+Welcome to the Pizza Pipeline documentation! This index will help you navigate the various guides and references available.
 
 ## 📁 Documentation Structure
 
@@ -27,7 +27,7 @@ See the vertex repository for:
 ## 🎯 Getting Started
 
 ### For Users
-1. Start with [README.md](../README.md) - Understand what Kura is
+1. Start with [README.md](../README.md) - Understand what Pizza Pipeline is
 2. Follow the Quick Start section to set up locally
 3. Use the application!
 

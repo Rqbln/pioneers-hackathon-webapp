@@ -1,8 +1,8 @@
-# Kura - Mental Health Audio Journal
+# 🍕 Pizza Pipeline - Audio Journaling avec IA
 
-**Kura** is an AI-powered audio journaling platform that helps users track their emotional journey through natural voice recordings and intelligent analysis.
+**Pizza Pipeline** est une plateforme de journalisation audio alimentée par l'IA qui aide les utilisateurs à suivre leur parcours émotionnel grâce à des enregistrements vocaux naturels et une analyse intelligente.
 
-> 🏥 **Important**: Kura is NOT a medical tool. It's a personal wellness companion designed to complement, not replace, professional mental health care.
+> 🏥 **Important**: Pizza Pipeline n'est PAS un outil médical. C'est un compagnon de bien-être personnel conçu pour compléter, et non remplacer, les soins de santé mentale professionnels.
 
 ## ✨ Features
 
@@ -15,7 +15,7 @@
 
 ## 🎯 Core Values
 
-1. **Non-Medical**: Kura is a personal wellness tool, not a diagnostic instrument
+1. **Non-Medical**: Pizza Pipeline is a personal wellness tool, not a diagnostic instrument
 2. **Data Ownership**: Full user control - your recordings are never used to train AI models
 3. **Weather Metaphor**: Emotional states represented as weather (☀️ sunny to 🌩️ stormy) instead of cold clinical scores
 
@@ -148,7 +148,7 @@ Visual timeline showing emotional progression across weeks using weather metapho
 - [ ] **Docker**: `docker-compose up` → everything works
 - [ ] **Health**: GET /healthz → `{ok: true}`
 - [ ] **ffmpeg**: WebM → WAV 16kHz mono conversion
-- [ ] **GCS**: Storage with structure `mj-audio-raw/<YYYY-WXX>/session_*/`
+- [ ] **GCS**: Storage with structure `pz-audio-raw-build-unicorn25par-4813/<YYYY-WXX>/session_*/`
 
 ### UI Tests
 - [ ] **Responsive**: mobile/desktop compatibility

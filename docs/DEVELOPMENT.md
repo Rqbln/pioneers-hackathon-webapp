@@ -1,8 +1,8 @@
-# Kura Development Guide
+# Pizza Pipeline Development Guide
 
 ## Getting Started
 
-This guide will help you set up your development environment and start contributing to Kura's frontend.
+This guide will help you set up your development environment and start contributing to Pizza Pipeline's frontend.
 
 ## Prerequisites
 

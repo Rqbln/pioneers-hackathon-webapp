@@ -1,7 +1,7 @@
-# Kura Project Structure
+# Pizza Pipeline Project Structure
 
 ```
-kura-webapp/
+pizza-webapp/
 ├── README.md                      # Documentation complète
 ├── docker-compose.yml             # Orchestration Docker
 ├── dev-setup.sh                   # Script de setup automatique

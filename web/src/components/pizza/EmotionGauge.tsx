@@ -1,5 +1,5 @@
 import { Box, Typography, SxProps, Theme } from '@mui/material';
-import { kuraTokens } from '../../theme/theme';
+import { pizzaTokens } from '../../theme/theme';
 
 type Trend = 'up' | 'neutral' | 'down';
 
@@ -18,11 +18,11 @@ const trendIcons: Record<Trend, string> = {
 };
 
 const getWeatherColor = (value: number): string => {
-  if (value >= 80) return kuraTokens.weather.sunny;
-  if (value >= 60) return kuraTokens.weather.partlyCloudy;
-  if (value >= 40) return kuraTokens.weather.rainy;
-  if (value >= 20) return kuraTokens.weather.stormy;
-  return kuraTokens.weather.snowy;
+  if (value >= 80) return pizzaTokens.weather.sunny;
+  if (value >= 60) return pizzaTokens.weather.partlyCloudy;
+  if (value >= 40) return pizzaTokens.weather.rainy;
+  if (value >= 20) return pizzaTokens.weather.stormy;
+  return pizzaTokens.weather.snowy;
 };
 
 export default function EmotionGauge({

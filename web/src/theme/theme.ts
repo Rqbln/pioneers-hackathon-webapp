@@ -1,7 +1,7 @@
 import { createTheme, ThemeOptions } from '@mui/material/styles';
 
-// Kura Design Tokens
-const kuraTokens = {
+// Pizza Design Tokens
+const pizzaTokens = {
   // Primary Colors
   primary: {
     main: '#FF6B35',
@@ -48,30 +48,30 @@ const getThemeOptions = (mode: 'light' | 'dark'): ThemeOptions => ({
   palette: {
     mode,
     primary: {
-      main: mode === 'light' ? kuraTokens.primary.main : kuraTokens.dark.primary,
+      main: mode === 'light' ? pizzaTokens.primary.main : pizzaTokens.dark.primary,
       contrastText: '#ffffff',
     },
     secondary: {
-      main: kuraTokens.semantic.success,
+      main: pizzaTokens.semantic.success,
     },
     error: {
-      main: kuraTokens.semantic.error,
+      main: pizzaTokens.semantic.error,
     },
     warning: {
-      main: kuraTokens.semantic.warning,
+      main: pizzaTokens.semantic.warning,
     },
     success: {
-      main: kuraTokens.semantic.success,
+      main: pizzaTokens.semantic.success,
     },
     background: {
-      default: mode === 'light' ? kuraTokens.neutral.cream : kuraTokens.dark.background,
-      paper: mode === 'light' ? '#FFFFFF' : kuraTokens.dark.surface,
+      default: mode === 'light' ? pizzaTokens.neutral.cream : pizzaTokens.dark.background,
+      paper: mode === 'light' ? '#FFFFFF' : pizzaTokens.dark.surface,
     },
     text: {
-      primary: mode === 'light' ? kuraTokens.text.primary : kuraTokens.dark.text,
-      secondary: mode === 'light' ? kuraTokens.text.secondary : kuraTokens.dark.text,
+      primary: mode === 'light' ? pizzaTokens.text.primary : pizzaTokens.dark.text,
+      secondary: mode === 'light' ? pizzaTokens.text.secondary : pizzaTokens.dark.text,
     },
-    divider: mode === 'light' ? kuraTokens.border : 'rgba(231, 234, 240, 0.12)',
+    divider: mode === 'light' ? pizzaTokens.border : 'rgba(231, 234, 240, 0.12)',
   },
   typography: {
     fontFamily: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
@@ -159,7 +159,7 @@ const getThemeOptions = (mode: 'light' | 'dark'): ThemeOptions => ({
           },
           '&:focus-visible': {
             outline: '2px solid',
-            outlineColor: kuraTokens.primary.main,
+            outlineColor: pizzaTokens.primary.main,
             outlineOffset: '2px',
           },
         },
@@ -204,7 +204,7 @@ const getThemeOptions = (mode: 'light' | 'dark'): ThemeOptions => ({
           transition: 'all 120ms cubic-bezier(0.22, 1, 0.36, 1)',
           '&:focus-visible': {
             outline: '2px solid',
-            outlineColor: kuraTokens.primary.main,
+            outlineColor: pizzaTokens.primary.main,
             outlineOffset: '2px',
           },
         },
@@ -245,7 +245,7 @@ export const lightTheme = createTheme(getThemeOptions('light'));
 export const darkTheme = createTheme(getThemeOptions('dark'));
 
 // Export tokens for use in custom components
-export { kuraTokens };
+export { pizzaTokens };
 
 // Helper function to get current theme
 export const getTheme = (mode: 'light' | 'dark') =>

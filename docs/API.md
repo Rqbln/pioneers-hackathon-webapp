@@ -1,8 +1,8 @@
-# Kura API Integration Guide
+# Pizza Pipeline API Integration Guide
 
 ## Overview
 
-This guide describes how the Kura frontend communicates with the backend API. All API communication is handled through a centralized Axios client in `src/api/client.ts`.
+This guide describes how the Pizza Pipeline frontend communicates with the backend API. All API communication is handled through a centralized Axios client in `src/api/client.ts`.
 
 ## API Configuration
 
@@ -123,7 +123,7 @@ const uploadSession = async ({ audioBlob, timestamp }: UploadParams) => {
 ```json
 {
   "session_id": "sessions/2025-W03/session_20250115_103000.json",
-  "audio_url": "gs://mj-audio-raw/sessions/2025-W03/session_20250115_103000.wav",
+  "audio_url": "gs://pz-audio-raw-build-unicorn25par-4813/sessions/2025-W03/session_20250115_103000.wav",
   "status": "uploaded",
   "message": "Audio uploaded successfully. Pipeline will process automatically."
 }
@@ -221,7 +221,7 @@ const getSessionDetails = async (sessionId: string) => {
   "session_id": "sessions/2025-W03/session_20250115_103000.json",
   "week": "2025-W03",
   "timestamp": "2025-01-15T10:30:00Z",
-  "audio_url": "https://storage.googleapis.com/mj-audio-raw/sessions/2025-W03/session_20250115_103000.wav",
+  "audio_url": "https://storage.googleapis.com/pz-audio-raw-build-unicorn25par-4813/sessions/2025-W03/session_20250115_103000.wav",
   "transcription": "Full transcription text here...",
   "emotion_analysis": {
     "emotion_index": 72,
@@ -324,8 +324,8 @@ const getWeeklyReport = async (week: string) => {
     "speaking_rate": 3.1
   },
   "report_urls": {
-    "html": "https://storage.googleapis.com/mj-reports/2025-W03/weekly_report.html",
-    "pdf": "https://storage.googleapis.com/mj-reports/2025-W03/weekly_report.pdf"
+    "html": "https://storage.googleapis.com/pz-reports-build-unicorn25par-4813/2025-W03/weekly_report.html",
+    "pdf": "https://storage.googleapis.com/pz-reports-build-unicorn25par-4813/2025-W03/weekly_report.pdf"
   }
 }
 ```
@@ -636,7 +636,7 @@ The backend must allow frontend origin:
 ALLOWED_ORIGINS = [
     "http://localhost:5173",  # Vite dev server
     "http://localhost:3000",  # Alternative port
-    "https://kura.app",       # Production domain
+    "https://pizza-pipeline.app",  # Production domain
 ]
 ```
 

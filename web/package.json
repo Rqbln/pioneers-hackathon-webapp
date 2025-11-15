@@ -1,8 +1,9 @@
 {
-  "name": "diary-web",
+  "name": "pizza-webapp",
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "description": "Pizza Pipeline - Audio journaling with AI analysis",
   "scripts": {
     "dev": "vite --port 3000",
     "build": "tsc && vite build",

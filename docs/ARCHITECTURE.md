@@ -1,8 +1,8 @@
-# Kura Frontend Architecture
+# Pizza Pipeline Frontend Architecture
 
 ## Overview
 
-Kura's frontend is a modern React application built with TypeScript, Material-UI, and Vite. It provides an intuitive interface for audio journaling with real-time emotion tracking and visualization.
+Pizza Pipeline's frontend is a modern React application built with TypeScript, Material-UI, and Vite. It provides an intuitive interface for audio journaling with real-time emotion tracking and visualization.
 
 ## Technology Stack
 
@@ -49,7 +49,7 @@ web/
 │   │   ├── Navbar.tsx   # Main navigation
 │   │   ├── ChatWindow.tsx
 │   │   ├── ChatButton.tsx
-│   │   └── kura/        # Kura-specific components
+│   │   └── pizza/       # Pizza Pipeline-specific components
 │   │
 │   ├── routes/          # Page components
 │   │   ├── Dashboard.tsx      # Overview page
@@ -107,11 +107,11 @@ web/
 
 **Purpose:**
 - Display non-medical disclaimer
-- Ensure users understand Kura's purpose
+- Ensure users understand Pizza Pipeline's purpose
 - Dismissible but persists across sessions
 
 **Message:**
-> "Kura is not a medical tool. It's a personal wellness companion. Always consult healthcare professionals for medical advice."
+> "Pizza Pipeline is not a medical tool. It's a personal wellness companion. Always consult healthcare professionals for medical advice."
 
 ### 4. Dashboard Page
 

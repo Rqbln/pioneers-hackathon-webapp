@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Box, TextField, Button, Checkbox, FormControlLabel, Typography, keyframes } from "@mui/material";
 import { useChatStore } from "../store/chatStore";
 import { ChatMessage } from "../types";
-import { KuraAvatar, KuraMessage } from "./kura";
+import { PizzaAvatar, PizzaMessage } from "./pizza";
 
 const breathe = keyframes`
   0%, 100% {
@@ -33,10 +33,10 @@ function TypingIndicator() {
           },
         }}
       >
-        <KuraAvatar mood="happy" size={32} />
+        <PizzaAvatar mood="happy" size={32} />
       </Box>
       <Typography variant="body2" color="text.secondary" fontStyle="italic">
-        Kura is thinking{dots}
+        Pizza is thinking{dots}
       </Typography>
     </Box>
   );
@@ -95,9 +95,9 @@ export default function ChatWindow() {
           <Box key={message.id} sx={{ mb: 3 }}>
             {message.role === "assistant" && (
               <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5, mb: 1 }}>
-                <KuraAvatar mood="happy" size={32} />
+                <PizzaAvatar mood="happy" size={32} />
                 <Typography variant="caption" color="text.secondary">
-                  Kura • {new Date(message.created_at).toLocaleTimeString('en-US')}
+                  Pizza • {new Date(message.created_at).toLocaleTimeString('en-US')}
                 </Typography>
               </Box>
             )}
@@ -108,9 +108,9 @@ export default function ChatWindow() {
                 </Typography>
               </Box>
             )}
-            <KuraMessage sender={message.role === "user" ? "user" : "kura"}>
+            <PizzaMessage sender={message.role === "user" ? "user" : "pizza"}>
               {message.content}
-            </KuraMessage>
+            </PizzaMessage>
           </Box>
         ))}
         {showTyping && <TypingIndicator />}

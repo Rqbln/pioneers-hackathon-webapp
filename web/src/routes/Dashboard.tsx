@@ -14,8 +14,8 @@ import {
   EmotionGauge, 
   WeatherIcon, 
   WeekSelector,
-  KuraLoader 
-} from '../components/kura';
+  PizzaLoader 
+} from '../components/pizza';
 
 type WeatherType = 'sunny' | 'partly-cloudy' | 'rainy' | 'stormy' | 'snowy';
 
@@ -116,7 +116,7 @@ export default function Dashboard(): JSX.Element {
   if (loading) {
     return (
       <Box sx={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '400px' }}>
-        <KuraLoader />
+        <PizzaLoader />
       </Box>
     );
   }

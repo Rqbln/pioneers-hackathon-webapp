@@ -1,7 +1,7 @@
 import { Box, CircularProgress, SxProps, Theme, keyframes } from '@mui/material';
-import KuraAvatar from './KuraAvatar';
+import PizzaAvatar from './PizzaAvatar';
 
-interface KuraLoaderProps {
+interface PizzaLoaderProps {
   size?: number;
   sx?: SxProps<Theme>;
 }
@@ -15,7 +15,7 @@ const breathe = keyframes`
   }
 `;
 
-export default function KuraLoader({ size = 80, sx }: KuraLoaderProps) {
+export default function PizzaLoader({ size = 80, sx }: PizzaLoaderProps) {
   return (
     <Box
       sx={{
@@ -44,7 +44,7 @@ export default function KuraLoader({ size = 80, sx }: KuraLoaderProps) {
           },
         }}
       >
-        <KuraAvatar mood="happy" size={size * 0.6} />
+        <PizzaAvatar mood="happy" size={size * 0.6} />
       </Box>
     </Box>
   );

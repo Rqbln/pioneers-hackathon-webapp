@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Box, Typography, Select, MenuItem, FormControl, InputLabel } from "@mui/material";
 import { getTrends } from "../api/client";
 import { TrendsResponse } from "../types";
-import { EmptyState, KuraLoader, WeatherIcon } from "../components/kura";
+import { EmptyState, PizzaLoader, WeatherIcon } from "../components/pizza";
 
 export default function MentalWeather() {
   const [weeks, setWeeks] = useState(4);
@@ -73,7 +73,7 @@ export default function MentalWeather() {
 
       {loading ? (
         <Box sx={{ display: 'flex', justifyContent: 'center', py: 8 }}>
-          <KuraLoader size={120} />
+          <PizzaLoader size={120} />
         </Box>
       ) : error ? (
         <EmptyState
